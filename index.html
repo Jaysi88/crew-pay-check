@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crew Pay Check - See how your pay compares</title>
+<meta name="description" content="Crew Pay Check: see how your monthly pay compares with public salary data for cruise ship, casino and hospitality roles. Built by crew, for crew.">
+<meta name="theme-color" content="#1f3a34">
+<meta property="og:title" content="Crew Pay Check">
+<meta property="og:description" content="See how your pay compares - built by crew, for crew.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f3a34'/%3E%3Cpath d='M8 22V12h4v10zm6 0V7h4v15zm6 0v-6h4v6z' fill='%23f4f1ea'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="./">Crew Pay Check</a>
+    <a class="header-link" href="#sources">Sources</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Am I paid fairly?</h1>
+    <p class="tagline">See how your pay compares — built by crew, for crew.</p>
+    <p class="lede">For cruise ship, casino and hospitality crew. Pick your role and where you work, enter your monthly pay, and see if you sit below, around or above the typical range.</p>
+  </section>
+
+  <section class="card form-card" aria-labelledby="form-title">
+    <h2 id="form-title" class="sr-only">Check your pay</h2>
+    <form id="check-form" novalidate>
+      <div class="field">
+        <label for="dept">Department</label>
+        <select id="dept" name="dept"></select>
+      </div>
+      <div class="field">
+        <label for="role">Role</label>
+        <select id="role" name="role"></select>
+      </div>
+      <div class="field">
+        <label for="region">Where you work</label>
+        <select id="region" name="region"></select>
+      </div>
+      <div class="field">
+        <label for="exp">Experience</label>
+        <select id="exp" name="exp"></select>
+      </div>
+      <div class="field pay-field">
+        <label for="pay">Your monthly pay</label>
+        <div class="pay-row">
+          <input id="pay" name="pay" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 2,000" aria-describedby="pay-help">
+          <select id="currency" name="currency" aria-label="Currency">
+            <option value="USD">USD</option>
+            <option value="SGD">SGD</option>
+            <option value="MYR">MYR</option>
+            <option value="PHP">PHP</option>
+            <option value="AED">AED</option>
+            <option value="MMK">MMK</option>
+          </select>
+        </div>
+        <p id="pay-help" class="help">Enter your total monthly pay, including tips or service charges if you get them. Cruise ranges are guides that may include tips; land figures are wages as published.</p>
+      </div>
+      <button type="submit" class="btn btn-primary">Check my pay</button>
+      <p id="form-error" class="error" role="alert" hidden></p>
+    </form>
+    <p class="estimate-label">All figures are estimates from public sources.</p>
+  </section>
+
+  <section id="result" class="card result" aria-live="polite" hidden>
+    <p class="result-kicker" id="result-context"></p>
+    <p class="verdict" id="verdict"></p>
+    <p class="verdict-detail" id="verdict-detail"></p>
+
+    <div class="scale" id="scale" aria-hidden="true">
+      <div class="scale-track">
+        <div class="scale-band" id="scale-band"></div>
+        <div class="scale-marker" id="scale-marker"></div>
+      </div>
+      <div class="scale-labels"><span id="scale-low"></span><span id="scale-high"></span></div>
+    </div>
+
+    <dl class="stats">
+      <div><dt>Your pay (USD / month)</dt><dd id="stat-you"></dd></div>
+      <div><dt>Typical range (USD / month)</dt><dd id="stat-range"></dd></div>
+      <div id="stat-median-wrap"><dt>Median</dt><dd id="stat-median"></dd></div>
+    </dl>
+    <p class="orig" id="orig-range"></p>
+    <p class="basis" id="basis"></p>
+
+    <div class="tip">
+      <h3>How to earn more</h3>
+      <p id="tip-text"></p>
+    </div>
+    <p class="exp-note" id="exp-note"></p>
+
+    <div class="share">
+      <h3>Share with your crew</h3>
+      <div class="share-row">
+        <button type="button" class="btn" id="share-native" hidden>Share</button>
+        <a class="btn" id="share-wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+        <button type="button" class="btn" id="share-copy">Copy link</button>
+      </div>
+      <p class="share-status" id="share-status" role="status"></p>
+    </div>
+  </section>
+
+  <!-- Future ad unit: paste ad network code here when ready.
+  <aside class="ad-slot" aria-label="Advertisement"></aside>
+  -->
+
+  <section class="card cta" aria-labelledby="cta-title">
+    <p class="cta-kicker">Career help</p>
+    <h2 id="cta-title">Get your CV and promotion plan reviewed by a casino Pit Manager</h2>
+    <p>A personal review of your CV and a clear plan for your next promotion, from someone who has worked the casino floor for years.</p>
+    <div class="cta-row">
+      <span class="price">$9</span>
+      <a class="btn btn-primary" href="mailto:jaytun2025@gmail.com?subject=CV%20review">Request a CV review</a>
+    </div>
+  </section>
+
+  <section class="card notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Good to know</h2>
+    <ul id="reference-list"></ul>
+    <p>Cruise pay often comes with free cabin, meals and medical care, so the same salary can go further at sea than on land. Land salaries usually do not include housing.</p>
+    <p id="fx-note"></p>
+  </section>
+
+  <section class="card sources" id="sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">Sources</h2>
+    <p class="help">Every range in this tool comes from one of these public sources. Figures are estimates from public sources and may differ from your contract.</p>
+    <ol id="source-list"></ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>A Next Wave Fusion project</p>
+    <p class="fine">Independent tool. Not affiliated with or endorsed by any cruise line, casino or employer. Nothing you enter is sent or stored.</p>
+  </div>
+</footer>
+
+<noscript><p class="wrap">Please turn on JavaScript to use the checker.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>

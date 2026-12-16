@@ -1,0 +1,617 @@
+{
+  "meta": {
+    "name": "Crew Pay Check",
+    "dataCompiled": "2026-12-17",
+    "note": "All figures are estimates from public sources. Ranges are monthly; annual source figures are divided by 12."
+  },
+  "fx": {
+    "base": "USD",
+    "date": "2026-12-16",
+    "sourceName": "ExchangeRate-API open endpoint (open.er-api.com), updated 16 Dec 2026 00:02 UTC",
+    "sourceUrl": "https://www.exchangerate-api.com",
+    "note": "Fixed rates for guidance only. MMK is a market estimate and can differ from the rate you are offered.",
+    "rates": {
+      "USD": 1,
+      "SGD": 1.300123,
+      "MYR": 4.179743,
+      "PHP": 64.000918,
+      "AED": 3.6725,
+      "MMK": 2099.481814
+    }
+  },
+  "sources": {
+    "clas_casino": {
+      "title": "Crew Life at Sea - Casino career path (salary guides)",
+      "url": "https://crewlifeatsea.com/casino-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "clas_fb": {
+      "title": "Crew Life at Sea - Food and beverage career path (salary guides)",
+      "url": "https://crewlifeatsea.com/food-beverage-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "clas_hk": {
+      "title": "Crew Life at Sea - Housekeeping career path (salary guides)",
+      "url": "https://crewlifeatsea.com/housekeeping-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "clas_fd": {
+      "title": "Crew Life at Sea - Front desk career path (salary guides)",
+      "url": "https://crewlifeatsea.com/front-desk-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "clas_cul": {
+      "title": "Crew Life at Sea - Culinary career path (salary guides)",
+      "url": "https://crewlifeatsea.com/culinary-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "clas_deck": {
+      "title": "Crew Life at Sea - Deck department career path (salary guides)",
+      "url": "https://crewlifeatsea.com/deck-department-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "clas_eng": {
+      "title": "Crew Life at Sea - Engine / technical career path (salary guides)",
+      "url": "https://crewlifeatsea.com/engine-technical-career-path/",
+      "date": "accessed 2026-12-17"
+    },
+    "acj_slot": {
+      "title": "AllCruiseJobs - Slot Technician onboard cruise ship, job ad ($2,300/month)",
+      "url": "https://www.allcruisejobs.com/i62174/slot-technician-onboard-cruise-ship/",
+      "date": "updated 2026-11-02"
+    },
+    "mom_sg": {
+      "title": "Singapore Ministry of Manpower - Occupational Wages 2025, Table 4 (median, 25th and 75th percentile monthly gross wages, all industries, June 2025)",
+      "url": "https://stats.mom.gov.sg/publications/statistical-tables-occupational-wages-2025/",
+      "date": "June 2025 data"
+    },
+    "js_sg_cage": {
+      "title": "Jobstreet Singapore - Cage Cashier salary (25th-75th percentile of employer-disclosed job ad salaries)",
+      "url": "https://sg.jobstreet.com/career-advice/role/cage-cashier/salary",
+      "date": "December 2026"
+    },
+    "onet_dealer": {
+      "title": "O*NET OnLine / US BLS - Gambling Dealers (39-3011), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/39-3011.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_sup": {
+      "title": "O*NET OnLine / US BLS - First-Line Supervisors of Gambling Services Workers (39-1013), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/39-1013.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_mgr": {
+      "title": "O*NET OnLine / US BLS - Gambling Managers (11-9071), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/11-9071.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_waiter": {
+      "title": "O*NET OnLine / US BLS - Waiters and Waitresses (35-3031), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/35-3031.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_bar": {
+      "title": "O*NET OnLine / US BLS - Bartenders (35-3011), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/35-3011.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_maid": {
+      "title": "O*NET OnLine / US BLS - Maids and Housekeeping Cleaners (37-2012), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/37-2012.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_desk": {
+      "title": "O*NET OnLine / US BLS - Hotel, Motel, and Resort Desk Clerks (43-4081), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/43-4081.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "onet_cook": {
+      "title": "O*NET OnLine / US BLS - Cooks, Restaurant (35-2014), Nevada wages",
+      "url": "https://www.onetonline.org/link/localwages/35-2014.00?st=NV",
+      "date": "2025 wage data"
+    },
+    "js_ph_bar": {
+      "title": "Jobstreet Philippines - Bartender salary (25th-75th percentile of employer-disclosed job ad salaries)",
+      "url": "https://ph.jobstreet.com/career-advice/role/bartender/salary",
+      "date": "December 2026"
+    },
+    "js_ph_room": {
+      "title": "Jobstreet Philippines - Room Attendant salary (25th-75th percentile)",
+      "url": "https://ph.jobstreet.com/career-advice/role/room-attendant/salary",
+      "date": "December 2026"
+    },
+    "js_ph_cook": {
+      "title": "Jobstreet Philippines - Cook salary (25th-75th percentile)",
+      "url": "https://ph.jobstreet.com/career-advice/role/cook/salary",
+      "date": "December 2026"
+    },
+    "js_ph_recep": {
+      "title": "Jobstreet Philippines - Receptionist salary (25th-75th percentile)",
+      "url": "https://ph.jobstreet.com/career-advice/role/receptionist/salary",
+      "date": "December 2026"
+    },
+    "ilo_ab": {
+      "title": "ITF Seafarers - Wages: ILO recommended minimum basic wage for an able seafarer",
+      "url": "https://www.itfseafarers.org/en/resources/wages",
+      "date": "effective 2026-01-01"
+    },
+    "macau_dsec": {
+      "title": "AGB, reporting Macau DSEC - Macau dealers' average monthly earnings, June 2026",
+      "url": "https://agbrief.com/news/macau/28/08/2026/macau-gaming-worker-salaries-rise-4-6-to-3580-in-june/",
+      "date": "2026-08-28"
+    },
+    "cruisegalore_waiter": {
+      "title": "Cruise Galore - How much do cruise ship waiters really make?",
+      "url": "https://cruisegalore.com/cruise-waiter-salary/",
+      "date": "2025-09-08"
+    },
+    "cruisegalore_steward": {
+      "title": "Cruise Galore - How much do cabin stewards really make on a cruise?",
+      "url": "https://cruisegalore.com/cabin-steward-salary/",
+      "date": "2025-09-26"
+    },
+    "oceanhire": {
+      "title": "OceanHire - Cruise ship salaries: how much crew earn and how pay works",
+      "url": "https://oceanhire.co/blog/cruise-ship-salary-how-crew-pay-works/",
+      "date": "2026-11-01"
+    },
+    "ccp_guide": {
+      "title": "Cruise Career Pro - Cruise ship salary guide 2026",
+      "url": "https://cruisecareerpro.com/blog/cruise-ship-salary-guide-2026/",
+      "date": "2026-06-18"
+    }
+  },
+  "references": [
+    {
+      "source": "ilo_ab",
+      "text": "ILO recommended minimum basic wage for an able seafarer: USD 690 per month from 1 January 2026 (USD 704 from 2027)."
+    },
+    {
+      "source": "macau_dsec",
+      "text": "Macau: dealers' average monthly earnings were MOP 22,130 (about US$2,770) in June 2026. Only an average is published, so Macau is not in the checker yet."
+    },
+    {
+      "source": "acj_slot",
+      "text": "Cruise slot technician: one published job ad offered $2,300 per month (updated 2 Nov 2026). One ad is not a range, so slot technician is not in the checker yet."
+    },
+    {
+      "source": "ccp_guide",
+      "text": "Cruise pay varies widely by cruise line, and for waiters, stewards and bartenders tips or service charges can be a large part of take-home pay. Other guides give different figures, so treat every range as a guide."
+    }
+  ],
+  "departments": [
+    {
+      "id": "casino",
+      "label": "Casino"
+    },
+    {
+      "id": "fb",
+      "label": "Food & beverage"
+    },
+    {
+      "id": "housekeeping",
+      "label": "Housekeeping"
+    },
+    {
+      "id": "galley",
+      "label": "Galley / kitchen"
+    },
+    {
+      "id": "frontdesk",
+      "label": "Front desk / guest services"
+    },
+    {
+      "id": "deckengine",
+      "label": "Deck & engine"
+    }
+  ],
+  "regions": [
+    {
+      "id": "cruise",
+      "label": "Cruise ships (at sea)"
+    },
+    {
+      "id": "sg",
+      "label": "Singapore (land)"
+    },
+    {
+      "id": "lv",
+      "label": "Las Vegas, USA (land)"
+    },
+    {
+      "id": "ph",
+      "label": "Philippines (land)"
+    }
+  ],
+  "experience": [
+    {
+      "id": "0-1",
+      "label": "Less than 1 year"
+    },
+    {
+      "id": "1-3",
+      "label": "1-3 years"
+    },
+    {
+      "id": "3-7",
+      "label": "3-7 years"
+    },
+    {
+      "id": "7+",
+      "label": "More than 7 years"
+    }
+  ],
+  "roles": [
+    {
+      "id": "dealer",
+      "dept": "casino",
+      "label": "Casino dealer",
+      "tip": "Deal more games: adding baccarat, craps or roulette to card games makes you more useful on the rota. Keep a clean error record and ask what the inspector track requires.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 1200,
+          "high": 2500,
+          "source": "clas_casino",
+          "basis": "Salary guide range, Casino Dealer"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 3491,
+          "median": 3958,
+          "high": 4378,
+          "source": "mom_sg",
+          "basis": "Bookmaker/Croupier/Casino dealer, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 24960,
+          "median": 25690,
+          "high": 26250,
+          "source": "onet_dealer",
+          "basis": "Gambling Dealers, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        }
+      }
+    },
+    {
+      "id": "senior_dealer",
+      "dept": "casino",
+      "label": "Senior dealer",
+      "tip": "Senior dealers move up by knowing more games and helping train new dealers. Ask your manager what the inspector assessment covers and prepare for it.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 1800,
+          "high": 3000,
+          "source": "clas_casino",
+          "basis": "Salary guide range, Senior Dealer"
+        }
+      }
+    },
+    {
+      "id": "inspector",
+      "dept": "casino",
+      "label": "Inspector / floor supervisor",
+      "tip": "Inspectors who run a pit well, handle disputes calmly and write clear reports are the ones picked for pit boss or supervisor roles. Keep a record of extra responsibility you take on.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 2500,
+          "high": 3800,
+          "source": "clas_casino",
+          "basis": "Salary guide range, Inspector"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 3450,
+          "median": 4000,
+          "high": 4879,
+          "source": "mom_sg",
+          "basis": "Gaming supervisor, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 59260,
+          "median": 67320,
+          "high": 84700,
+          "source": "onet_sup",
+          "basis": "First-Line Supervisors of Gambling Services Workers, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        }
+      }
+    },
+    {
+      "id": "pit",
+      "dept": "casino",
+      "label": "Pit manager / pit boss",
+      "tip": "Pit managers grow by showing results: game pace, table yield, staff development and clean audits. A short record of what you improved helps in promotion talks and interviews.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 3200,
+          "high": 4800,
+          "source": "clas_casino",
+          "basis": "Salary guide range, Pit Boss"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 6081,
+          "median": 7918,
+          "high": 9740,
+          "source": "mom_sg",
+          "basis": "Casino operations manager, gross wage, 25th-75th percentile, all industries (closest published role)"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 75650,
+          "median": 94580,
+          "high": 136620,
+          "source": "onet_mgr",
+          "basis": "Gambling Managers, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        }
+      }
+    },
+    {
+      "id": "shift_mgr",
+      "dept": "casino",
+      "label": "Casino shift manager",
+      "tip": "At shift-manager level the next step is usually casino manager. Build experience with budgets, compliance and staffing plans across the whole casino.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 4000,
+          "high": 5800,
+          "source": "clas_casino",
+          "basis": "Salary guide range, Casino Shift Manager"
+        }
+      }
+    },
+    {
+      "id": "slot",
+      "dept": "casino",
+      "label": "Slot technician",
+      "tip": "Slot technicians who can fix more machine types, handle networked systems and train juniors move toward head technician roles.",
+      "ranges": {}
+    },
+    {
+      "id": "cashier",
+      "dept": "casino",
+      "label": "Casino / cage cashier",
+      "tip": "Cage cashiers who learn count-room, audit and chip procedures, and keep zero-variance records, are strong candidates for senior cashier or cage supervisor.",
+      "ranges": {
+        "sg": {
+          "currency": "SGD",
+          "low": 2600,
+          "median": 2650,
+          "high": 3000,
+          "source": "js_sg_cage",
+          "basis": "Cage Cashier, 25th-75th percentile of salaries in job ads"
+        }
+      }
+    },
+    {
+      "id": "waiter",
+      "dept": "fb",
+      "label": "Waiter / server",
+      "tip": "On ships, guest feedback feeds into promotion and tips. Aim for head waiter, and learn wine and drinks service to move to specialty restaurants.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 2500,
+          "high": 4500,
+          "source": "clas_fb",
+          "basis": "Salary guide range, Dining Room Waiter"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 1600,
+          "median": 1600,
+          "high": 2280,
+          "source": "mom_sg",
+          "basis": "Waiter, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 25030,
+          "median": 27110,
+          "high": 35720,
+          "source": "onet_waiter",
+          "basis": "Waiters and Waitresses, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        }
+      }
+    },
+    {
+      "id": "bartender",
+      "dept": "fb",
+      "label": "Bartender",
+      "tip": "Learn classic and signature cocktails, upselling and bar stock control. Senior bartender and bar supervisor roles pay more, and mixology certificates help.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 2000,
+          "high": 4000,
+          "source": "clas_fb",
+          "basis": "Salary guide range, Bartender"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 1600,
+          "median": 2751,
+          "high": 3470,
+          "source": "mom_sg",
+          "basis": "Bartender/Mixologist, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 25470,
+          "median": 33750,
+          "high": 43950,
+          "source": "onet_bar",
+          "basis": "Bartenders, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        },
+        "ph": {
+          "currency": "PHP",
+          "low": 18000,
+          "median": 18500,
+          "high": 21000,
+          "source": "js_ph_bar",
+          "basis": "Bartender, 25th-75th percentile of salaries in job ads"
+        }
+      }
+    },
+    {
+      "id": "steward",
+      "dept": "housekeeping",
+      "label": "Cabin steward / room attendant",
+      "tip": "Strong guest reviews and a spotless cabin record help you move to suite attendant or butler roles, which usually pay more.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 2000,
+          "high": 3500,
+          "source": "clas_hk",
+          "basis": "Salary guide range, Cabin Steward"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 1800,
+          "median": 2110,
+          "high": 2500,
+          "source": "mom_sg",
+          "basis": "Housekeeping/Linen room attendant, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 36060,
+          "median": 48140,
+          "high": 50370,
+          "source": "onet_maid",
+          "basis": "Maids and Housekeeping Cleaners, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        },
+        "ph": {
+          "currency": "PHP",
+          "low": 17000,
+          "median": 18460,
+          "high": 20000,
+          "source": "js_ph_room",
+          "basis": "Room Attendant, 25th-75th percentile of salaries in job ads"
+        }
+      }
+    },
+    {
+      "id": "cook",
+      "dept": "galley",
+      "label": "Cook / chef de partie",
+      "tip": "Each step up the galley ladder (commis, chef de partie, sous chef) comes with a pay rise. Extra cuisine skills and food-safety certificates help.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 2500,
+          "high": 3500,
+          "source": "clas_cul",
+          "basis": "Salary guide range, Chef de Partie"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 1600,
+          "median": 1897,
+          "high": 3000,
+          "source": "mom_sg",
+          "basis": "Cook, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 36530,
+          "median": 38800,
+          "high": 50550,
+          "source": "onet_cook",
+          "basis": "Cooks, Restaurant, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        },
+        "ph": {
+          "currency": "PHP",
+          "low": 18000,
+          "median": 18850,
+          "high": 20000,
+          "source": "js_ph_cook",
+          "basis": "Cook, 25th-75th percentile of salaries in job ads"
+        }
+      }
+    },
+    {
+      "id": "frontdesk",
+      "dept": "frontdesk",
+      "label": "Front desk / receptionist",
+      "tip": "Learn the property system well, handle complaints calmly and take on cash and account duties. Supervisor and concierge roles are the usual next step.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 1800,
+          "high": 2500,
+          "source": "clas_fd",
+          "basis": "Salary guide range, Receptionist (front desk)"
+        },
+        "sg": {
+          "currency": "SGD",
+          "low": 2590,
+          "median": 3100,
+          "high": 3752,
+          "source": "mom_sg",
+          "basis": "Hotel receptionist, gross wage, 25th-75th percentile, all industries"
+        },
+        "lv": {
+          "currency": "USD",
+          "period": "annual",
+          "low": 34780,
+          "median": 40760,
+          "high": 44360,
+          "source": "onet_desk",
+          "basis": "Hotel, Motel, and Resort Desk Clerks, annual wage, 25th-75th percentile, Las Vegas-Henderson-North Las Vegas"
+        },
+        "ph": {
+          "currency": "PHP",
+          "low": 17000,
+          "median": 19000,
+          "high": 20000,
+          "source": "js_ph_recep",
+          "basis": "Receptionist, 25th-75th percentile of salaries in job ads"
+        }
+      }
+    },
+    {
+      "id": "deck",
+      "dept": "deckengine",
+      "label": "Deck rating (AB / bosun)",
+      "tip": "Ratings move up with sea time and certificates. Ask about the bosun route or officer cadet programmes if you want to progress.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 1800,
+          "high": 2800,
+          "source": "clas_deck",
+          "basis": "Salary guide range, AB Seaman / Bosun"
+        }
+      }
+    },
+    {
+      "id": "engine",
+      "dept": "deckengine",
+      "label": "Engine rating (oiler / motorman)",
+      "tip": "Engine ratings progress with sea time, watchkeeping skills and certificates. Ask your engineers which courses count toward the next rank.",
+      "ranges": {
+        "cruise": {
+          "currency": "USD",
+          "low": 2000,
+          "high": 2800,
+          "source": "clas_eng",
+          "basis": "Salary guide range, Oiler / Motorman"
+        }
+      }
+    }
+  ]
+}
